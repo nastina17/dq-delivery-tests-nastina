@@ -17,7 +17,8 @@
 
 *What is DQ_Delivery and what business problem does the data platform solve? Who uses the Operations Dashboard and what decisions does it support?*
 
-[Your answer]
+DQ_Delivery is a data platform for Spanish RutaRápida company which shows the monitoring delivery performance, revenue and capacity.
+The dashboard is designed for operational and regional managers as well as for business leadership and partners. It monitors deliveries, tracks revenue, cancellations and refunds. Moreover, the platform displays courier workload and allocates resources across regions.
 
 ### 1.2 Data Sources in Scope
 
@@ -33,13 +34,35 @@
 
 *Who would realistically be on a team running this kind of pipeline (even if some roles are hypothetical for this training project)? What is the DQE specifically responsible for here — and what is explicitly NOT the DQE's job?*
 
-[Your answer]
+Team running the DQ_Delivery data platform:
+- Data Owner defines business rules, data definitions and priorities.
+- Data Engineer manages data ingestion, staging tables and pipeline infrastructure.
+- Analytics Engineer builds transformations, curated data models and analytical views.
+- Data Quality Engineer (DQE) tests data quality, identifies discrepancies and validates results.
+- Operations Lead owns delivery and courier performance requirements.
+- Finance Lead owns revenue, refunds, and financial reporting requirements.
+
+DQE is responsible for detecting, prioritizing, validating and documenting data quality issues across the pipeline. DQE tests the quarantine rules, checks whether records are correctly quarantined, verifies that dashboard results meet the documented acceptance criteria and reports discrepancies.
+
+DQE is NOT responsible for defining business rules, deciding business priorities, fixing production bugs and on time delivery.
 
 ### 1.4 Definition of "Done"
 
 *What does "this project's data quality work is done" mean? Be specific — not "all bugs fixed," but a real, testable definition for a DQE engagement.*
 
-[Your answer]
+Data quality work is considered complete when 
+- DQE has executed all agreed validation tests
+- confirmed that on-time delivery rate reconciled with order_status_history
+- verified cancelled and unassigned orders have no records lost
+- verified that average orders per courier are consistent with order volume changes
+- verified that courier region chart matches courier_productivity ranking
+- compared previous-period values are correct in KPIs
+- verified that total revenue reconciles with PMS completed payments
+- verified that refund rate matches the finance workbook
+- confirmed that there is no undisclosed double-counting
+- documented any remaining discrepancies with evidence
+- Operations Lead approves operational metrics
+- Finance Lead approves financial metrics
 
 ---
 
