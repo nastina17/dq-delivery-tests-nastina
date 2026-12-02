@@ -18,7 +18,7 @@
 *What is DQ_Delivery and what business problem does the data platform solve? Who uses the Operations Dashboard and what decisions does it support?*
 
 DQ_Delivery is a data platform for Spanish RutaRápida company which shows the monitoring delivery performance, revenue and capacity.
-The dashboard is designed for Operations Lead and Finance Lead as well as for business leadership and partners. It monitors deliveries, tracks revenue, cancellations and refunds. Moreover, the platform displays courier workload and allocates resources across regions.
+The dashboard is designed for Operations Lead and Finance Lead as well as for business leadership. It monitors deliveries, tracks revenue, cancellations and refunds. Moreover, the platform displays courier workload and allocates resources across regions.
 
 ### 1.2 Data Sources in Scope
 
@@ -44,7 +44,7 @@ Team running the DQ_Delivery data platform:
 
 DQE is responsible for detecting, prioritizing, validating and documenting data quality issues across the pipeline. DQE tests the quarantine rules, checks whether records are correctly quarantined, verifies that dashboard results meet the documented acceptance criteria and reports discrepancies.
 
-DQE is NOT responsible for defining business rules, deciding business priorities, fixing production bugs and approving on time delivery definition. Data Owner is accountable for on-time delivery definition. Data Engineer Production is responsible for production fix implementation. Analytics Engineer is responsible for on-time delivery definition. Operations Lead is  accountable for delivery & resource dashboard and ops metrics sign off as well as responsible for consumer on-time delivery definition. Finance Lead is accountable for revenue dashboard and finance metrics sign off.
+DQE is NOT responsible for defining business rules, deciding business priorities, fixing production bugs and approving on time delivery definition. Data Owner is accountable for on-time delivery definition. Data Engineer is responsible for production fix implementation. Analytics Engineer is responsible for on-time delivery definition. Operations Lead is  accountable for delivery & resource dashboard and ops metrics sign off as well as responsible for consumer on-time delivery definition. Finance Lead is accountable for revenue dashboard and finance metrics sign off.
 
 ### 1.4 Definition of "Done"
 
