@@ -1,8 +1,8 @@
 # DQ Strategy Document — DQ_Delivery
 
-**Author:** [your name]
+**Author:** Anastasiia Solodina
 **Project:** DQ_Delivery
-**Last updated:** [date]
+**Last updated:** 10/12/2026
 **Status:** Draft — In Progress
 
 > This document is built incrementally throughout Course 1. Each module adds to a specific section.
@@ -26,9 +26,9 @@ The dashboard is designed for Operations Lead and Finance Lead as well as for bu
 
 | Source System | Format | Provides |
 |---|---|---|
-| CRM | | |
-| OMS | | |
-| PMS | | |
+| CRM | CSV (customers.csv, addresses.csv) | Customer information and their addresses. |
+| OMS | JSON (orders.json, order_items.json, order_status_history.json, etc.) | Orders, order items, order status history, courier and product information. |
+| PMS | Parquet (payments.parquet, refunds.parquet) | Payment and refund transaction data. |
 
 ### 1.3 Project Team & DQE Responsibilities
 
@@ -74,8 +74,11 @@ Data quality work is considered complete when
 |---|---|
 | DQE | Data Quality Engineer |
 | STM | Source-to-Target Mapping |
-| | |
-
+| Revenue | The money earned from orders. The exact calculation rules, including the treatment of cancelled orders and completed payments |
+| Refund | Money returned to a customer, linked to the original payment through payment_id. |
+| Cancelled Order | An order whose final status is cancelled. |
+| Status 'In transit' | The courier is transporting the order to the customer. |
+| Source system | Identifies where the data or record comes from - the system or channel that originally created or sent it. |
 ---
 
 ## 3. Entry & Exit Criteria
